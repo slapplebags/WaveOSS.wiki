@@ -2,8 +2,8 @@
 Wave Open Source Sensor aims to provide an open source sensor capable of measuring swell period, direction, slope, and height, then transmitting the data via LoRA or similar long range unlicensed radio. 
 
 ## similar projects
-https://github.com/wattnotions/OpenWave
-https://github.com/jerabaul29/OpenMetBuoy-v2021a
+* https://github.com/wattnotions/OpenWave
+* https://github.com/jerabaul29/OpenMetBuoy-v2021a
 
 ## hardware
 * https://www.bosch-sensortec.com/products/smart-sensors/bno055/
